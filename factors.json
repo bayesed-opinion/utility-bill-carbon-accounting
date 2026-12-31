@@ -1,0 +1,29 @@
+{
+  "electricity": {
+    "label": "Electricity",
+    "unit": "kWh",
+    "kg_co2e_per_unit": 0.675,
+    "region": "India",
+    "year": "2025-26",
+    "source": "Central Electricity Authority, CO2 Baseline Database, version 22.0 (grid average including renewables)",
+    "url": "https://cea.nic.in/api/cdm-report-version/view-pdf/en/82"
+  },
+  "diesel": {
+    "label": "Diesel",
+    "unit": "litre",
+    "kg_co2e_per_unit": 2.66155,
+    "region": "United Kingdom",
+    "year": "2026",
+    "source": "UK Government GHG Conversion Factors (100% mineral diesel)",
+    "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+  },
+  "petrol": {
+    "label": "Petrol",
+    "unit": "litre",
+    "kg_co2e_per_unit": 2.35372,
+    "region": "United Kingdom",
+    "year": "2026",
+    "source": "UK Government GHG Conversion Factors (100% mineral petrol)",
+    "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+  }
+}
